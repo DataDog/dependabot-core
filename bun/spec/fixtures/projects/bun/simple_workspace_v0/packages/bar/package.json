@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "dependencies": {
     "chalk": "0.3.0",
-    "lodash": "^1.2.1",
+    "lodash": "^4.18.1",
     "foo": "workspace:*"
   },
   "devDependencies": {
